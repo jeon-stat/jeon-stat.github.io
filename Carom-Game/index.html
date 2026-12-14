@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>CAROM · 새 주소로 이전했어요</title>
+  <link rel="stylesheet" href="./transfer.css">
+  <script type="module" src="./transfer.js"></script>
+</head>
+<body>
+  <main>
+    <p class="brand">CAROM</p>
+    <h1>새 주소로 이전했어요</h1>
+    <p id="transfer-intro">이 브라우저의 캐릭터와 설정을 내려받은 뒤 <a href="https://carom-game.pages.dev/transfer.html">새 주소에서 가져올 수 있어요</a>.</p>
+    <button id="export-profile" type="button">백업 내려받기</button>
+    <form id="import-section" hidden>
+      <label for="backup-file">CAROM 백업 파일</label>
+      <input id="backup-file" type="file" accept=".json,application/json">
+      <p id="backup-preview" aria-live="polite"></p>
+      <button id="import-profile" type="submit" disabled>가져오기</button>
+      <small>백업에 들어 있는 항목은 이 브라우저의 기존 데이터를 덮어써요.</small>
+    </form>
+    <p id="transfer-status" role="status"></p>
+    <a id="game-link" class="play" href="https://carom-game.pages.dev/">새 게임 열기</a>
+  </main>
+</body>
+</html>

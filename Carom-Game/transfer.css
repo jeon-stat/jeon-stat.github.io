@@ -1,0 +1,26 @@
+:root {
+  color-scheme: dark;
+  font: 16px/1.6 "Malgun Gothic", system-ui, sans-serif;
+  background: #101b22;
+  color: #e9efe9;
+}
+body { margin: 0; }
+main { max-width: 37rem; margin: 0 auto; padding: clamp(2.5rem, 9vw, 6rem) 1.5rem; }
+.brand { color: #efce91; font-weight: 800; letter-spacing: .2em; }
+h1 { margin: 0; font-size: clamp(1.7rem, 6vw, 2.5rem); line-height: 1.2; }
+#transfer-intro, small { color: #b9cad1; }
+#transfer-intro a { color: #efce91; }
+button, .play {
+  display: inline-flex; padding: .55rem .9rem; border: 1px solid #70848e;
+  border-radius: .25rem; background: #20333f; color: inherit; font: inherit; cursor: pointer;
+}
+button:disabled { opacity: .45; cursor: default; }
+:focus-visible { outline: 2px solid #efce91; outline-offset: 3px; }
+form { margin: 1.25rem 0; padding: 1rem 0; border-top: 1px solid #3e535f; }
+label, input, small { display: block; }
+input { max-width: 100%; margin-top: .45rem; font: inherit; }
+small { margin-top: .45rem; }
+#backup-preview:empty { display: none; }
+#import-profile { margin-top: .65rem; }
+#transfer-status { min-height: 1.6rem; color: #efce91; }
+.play { background: #edcb90; color: #172527; text-decoration: none; font-weight: 750; }
